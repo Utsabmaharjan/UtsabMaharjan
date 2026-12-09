@@ -1,34 +1,74 @@
-### Hi there 👋
-<h1 align="center">Hi 👋, I'm Utsab Maharjan</h1>
-<h3 align="center">A passionate frontend developer</h3>
+# Hi there 👋, I'm Utsab Maharjan
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=utsabmaharjan&label=Profile%20views&color=0e75b6&style=flat" alt="utsabmaharjan" /> </p>
+### UI/UX Designer | Graphic Designer | Frontend Developer | QA Enthusiast
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=utsabmaharjan" alt="utsabmaharjan" /></a> </p>
+I'm passionate about designing creative digital experiences, developing modern websites, and ensuring software quality. I enjoy turning ideas into clean, user-friendly, and visually appealing designs.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+- 🎨 Interested in UI/UX and Graphic Design
+- 💻 Working with Frontend Development
+- 🔍 Interested in Software Testing and Quality Assurance
+- 🖌️ Creating creative graphics and modern interfaces
+- 🌱 Always learning new tools and technologies
+- 🤝 Open to collaboration and new opportunities
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+### 🎨 Design Skills
 
+- UI/UX Design
+- Wireframing & Prototyping
+- Website & App Design
+- Graphic Design
+- Branding & Logo Design
+- Social Media Design
+- Typography & Color Theory
 
+### 💻 Development Skills
 
+- HTML, CSS & JavaScript
+- Bootstrap & Tailwind CSS
+- React.js & TypeScript
+- PHP & Python
+- Node.js & Express.js
+- Django
+- MongoDB & MySQL
+- Git & GitHub
 
+### 🔍 Quality Assurance (QA)
 
+- Manual Testing
+- Functional Testing
+- UI Testing
+- Responsive Testing
+- Cross-Browser Testing
+- Bug Identification & Reporting
+- Test Case Preparation
+- Website Quality Checking
 
-<!--
-**Utsabmaharjan/UtsabMaharjan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Tools & Technologies
 
-Here are some ideas to get you started:
+\<p align="left"> \<a href="[https://www.figma.com/](https://www.figma.com/)">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg)" width="40" height="40" alt="Figma"/>\</a> \<a href="[https://www.adobe.com/products/photoshop.html](https://www.adobe.com/products/photoshop.html)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg)" width="40" height="40" alt="Photoshop"/>\</a> \<a href="[https://www.adobe.com/products/illustrator.html](https://www.adobe.com/products/illustrator.html)">\<img src="[https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg](https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg)" width="40" height="40" alt="Illustrator"/>\</a> \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)" width="40" height="40" alt="VS Code"/>\</a> \<a href="[https://www.postman.com/](https://www.postman.com/)">\<img src="[https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg](https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg)" width="40" height="40" alt="Postman"/>\</a> \<a href="[https://www.selenium.dev/](https://www.selenium.dev/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg)" width="40" height="40" alt="Selenium"/>\</a> \<a href="[https://git-scm.com/](https://git-scm.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="40" height="40" alt="Git"/>\</a> \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 GitHub Stats
+
+\<p> \<img src="[https://github-readme-stats.vercel.app/api?username=utsabmaharjan&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=utsabmaharjan\&show_icons=true\&theme=transparent\&hide_border=true)" alt="GitHub Stats"/> \</p>
+
+\<p> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=utsabmaharjan&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=utsabmaharjan\&layout=compact\&theme=transparent\&hide_border=true)" alt="Top Languages"/> \</p>
+
+### 🏆 GitHub Trophies
+
+\<p>
+\<img src="[https://github-profile-trophy.vercel.app/?username=utsabmaharjan&theme=flat&no-frame=true](https://github-profile-trophy.vercel.app/?username=utsabmaharjan\&theme=flat\&no-frame=true)" alt="GitHub Trophies"/>
+\</p>
+
+### 👀 Profile Views
+
+\<p>
+\<img src="[https://komarev.com/ghpvc/?username=utsabmaharjan&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=utsabmaharjan\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
+\</p>
+
+---
+
+### 🤝 Let's Connect!
+
+Always happy to connect with designers, developers, and creative people. Let's learn, share ideas, and build something amazing together!
+
+**"Design with creativity, develop with passion, and deliver with quality."**
