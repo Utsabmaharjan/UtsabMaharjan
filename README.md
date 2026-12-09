@@ -1,74 +1,63 @@
-# Hi there 👋, I'm Utsab Maharjan
+# Utsab Maharjan
 
-### UI/UX Designer | Graphic Designer | Frontend Developer | QA Enthusiast
+**UI/UX Designer · Graphic Designer · Frontend Developer · Quality Assurance**
 
-I'm passionate about designing creative digital experiences, developing modern websites, and ensuring software quality. I enjoy turning ideas into clean, user-friendly, and visually appealing designs.
+I create intuitive digital experiences through thoughtful design, creative visuals, frontend development, and software quality testing.
 
-- 🎨 Interested in UI/UX and Graphic Design
-- 💻 Working with Frontend Development
-- 🔍 Interested in Software Testing and Quality Assurance
-- 🖌️ Creating creative graphics and modern interfaces
-- 🌱 Always learning new tools and technologies
-- 🤝 Open to collaboration and new opportunities
+I enjoy transforming ideas into functional, user-friendly, and visually appealing digital products.
 
-### 🎨 Design Skills
+---
 
-- UI/UX Design
-- Wireframing & Prototyping
-- Website & App Design
-- Graphic Design
-- Branding & Logo Design
-- Social Media Design
-- Typography & Color Theory
+## Expertise
 
-### 💻 Development Skills
+| Area                  | Skills                                                        |
+| --------------------- | ------------------------------------------------------------- |
+| **UI/UX Design**      | Wireframing, Prototyping, User Interface, User Experience     |
+| **Graphic Design**    | Branding, Logo Design, Social Media Creatives, Visual Design  |
+| **Development**       | HTML, CSS, JavaScript, React, PHP, Python                     |
+| **Quality Assurance** | Manual Testing, Functional Testing, UI Testing, Bug Reporting |
 
-- HTML, CSS & JavaScript
-- Bootstrap & Tailwind CSS
-- React.js & TypeScript
-- PHP & Python
-- Node.js & Express.js
-- Django
-- MongoDB & MySQL
-- Git & GitHub
+## Tech Stack & Tools
 
-### 🔍 Quality Assurance (QA)
+**Design & Creative**
 
-- Manual Testing
-- Functional Testing
-- UI Testing
-- Responsive Testing
-- Cross-Browser Testing
-- Bug Identification & Reporting
-- Test Case Preparation
-- Website Quality Checking
+\<p align="left"> \<a href="[https://www.figma.com/](https://www.figma.com/)">\<img src="[https://skillicons.dev/icons?i=figma](https://skillicons.dev/icons?i=figma)" width="42" alt="Figma"/>\</a> \<a href="[https://www.adobe.com/products/photoshop.html](https://www.adobe.com/products/photoshop.html)">\<img src="[https://skillicons.dev/icons?i=ps](https://skillicons.dev/icons?i=ps)" width="42" alt="Photoshop"/>\</a> \<a href="[https://www.adobe.com/products/illustrator.html](https://www.adobe.com/products/illustrator.html)">\<img src="[https://skillicons.dev/icons?i=ai](https://skillicons.dev/icons?i=ai)" width="42" alt="Illustrator"/>\</a> \</p>
 
-### 🛠️ Tools & Technologies
+**Frontend & Backend Development**
 
-\<p align="left"> \<a href="[https://www.figma.com/](https://www.figma.com/)">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg)" width="40" height="40" alt="Figma"/>\</a> \<a href="[https://www.adobe.com/products/photoshop.html](https://www.adobe.com/products/photoshop.html)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg)" width="40" height="40" alt="Photoshop"/>\</a> \<a href="[https://www.adobe.com/products/illustrator.html](https://www.adobe.com/products/illustrator.html)">\<img src="[https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg](https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg)" width="40" height="40" alt="Illustrator"/>\</a> \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg)" width="40" height="40" alt="VS Code"/>\</a> \<a href="[https://www.postman.com/](https://www.postman.com/)">\<img src="[https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg](https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg)" width="40" height="40" alt="Postman"/>\</a> \<a href="[https://www.selenium.dev/](https://www.selenium.dev/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg)" width="40" height="40" alt="Selenium"/>\</a> \<a href="[https://git-scm.com/](https://git-scm.com/)">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="40" height="40" alt="Git"/>\</a> \</p>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,tailwind,react,nodejs,express,django,php,python,mongodb,mysql,git,github](https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,tailwind,react,nodejs,express,django,php,python,mongodb,mysql,git,github)" alt="Development Skills"/> \</p>
 
-### 📊 GitHub Stats
+**Testing & Quality Assurance**
 
-\<p> \<img src="[https://github-readme-stats.vercel.app/api?username=utsabmaharjan&show_icons=true&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api?username=utsabmaharjan\&show_icons=true\&theme=transparent\&hide_border=true)" alt="GitHub Stats"/> \</p>
-
-\<p> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=utsabmaharjan&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=utsabmaharjan\&layout=compact\&theme=transparent\&hide_border=true)" alt="Top Languages"/> \</p>
-
-### 🏆 GitHub Trophies
-
-\<p>
-\<img src="[https://github-profile-trophy.vercel.app/?username=utsabmaharjan&theme=flat&no-frame=true](https://github-profile-trophy.vercel.app/?username=utsabmaharjan\&theme=flat\&no-frame=true)" alt="GitHub Trophies"/>
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=postman,selenium](https://skillicons.dev/icons?i=postman,selenium)" alt="Testing Tools"/>
 \</p>
 
-### 👀 Profile Views
+## GitHub Overview
 
-\<p>
-\<img src="[https://komarev.com/ghpvc/?username=utsabmaharjan&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=utsabmaharjan\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views"/>
+\<p align="center">
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=utsabmaharjan&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=utsabmaharjan\&show_icons=true\&hide_border=true\&theme=transparent)" alt="GitHub Stats"/>
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=utsabmaharjan&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=utsabmaharjan\&layout=compact\&hide_border=true\&theme=transparent)" alt="Top Languages"/>
+\</p>
+
+\<p align="center">
+\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=utsabmaharjan&hide_border=true&theme=transparent](https://github-readme-streak-stats.herokuapp.com/?user=utsabmaharjan\&hide_border=true\&theme=transparent)" alt="GitHub Streak"/>
+\</p>
+
+## GitHub Achievements
+
+\<p align="center">
+\<img src="[https://github-profile-trophy.vercel.app/?username=utsabmaharjan&theme=flat&no-frame=true&margin-w=8](https://github-profile-trophy.vercel.app/?username=utsabmaharjan\&theme=flat\&no-frame=true\&margin-w=8)" alt="GitHub Trophies"/>
 \</p>
 
 ---
 
-### 🤝 Let's Connect!
+## Let's Connect
 
-Always happy to connect with designers, developers, and creative people. Let's learn, share ideas, and build something amazing together!
+I'm open to connecting with designers, developers, and creative professionals. Feel free to explore my repositories and collaborate on interesting projects.
 
-**"Design with creativity, develop with passion, and deliver with quality."**
+**Design thoughtfully. Develop creatively. Test thoroughly.**
+
+\<p align="center">
+\<img src="[https://komarev.com/ghpvc/?username=utsabmaharjan&label=PROFILE+VIEWS&color=64748b&style=flat](https://komarev.com/ghpvc/?username=utsabmaharjan\&label=PROFILE+VIEWS\&color=64748b\&style=flat)" alt="Profile Views"/>
+\</p>
