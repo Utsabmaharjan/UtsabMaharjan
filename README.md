@@ -1,6 +1,6 @@
 # Utsab Maharjan
 
-\<p align="center">   \<strong>UI/UX Designer · Graphic Designer · Frontend Developer · QA\</strong> \</p>
+<p align="center">   <strong>UI/UX Designer · Graphic Designer · Frontend Developer · QA</strong> </p>
 
 \<p align="center">   I design meaningful digital experiences, build modern web interfaces, and focus on delivering quality through thoughtful design and testing. \</p>
 
